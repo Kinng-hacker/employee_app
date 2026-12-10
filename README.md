@@ -1,5 +1,5 @@
 This is a sample project
 yes it is
-what is it called?
+what ios is it even?`
 I dont even know
 Do nto ask me
